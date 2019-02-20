@@ -1,1 +1,1 @@
-Welcome to the vikoverflow-frontend wiki!
+Welcome to the Vikoverflow-frontend wiki!
